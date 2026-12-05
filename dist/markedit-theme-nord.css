@@ -85,7 +85,7 @@
     --markedit-markdown-link-destination-color: #8fbcbb;
     --markedit-markdown-inline-code-color: #d8dee9;
     --markedit-markdown-inline-code-text-shadow: none;
-    --markedit-markdown-inline-code-background-color: #3b4252;
+    --markedit-markdown-inline-code-background-color: rgba(133, 145, 184, 0.2);
     --markedit-markdown-divider-color: #ebcb8b;
     --markedit-markdown-divider-text-shadow: none;
     --markedit-markdown-code-info-color: #5e81ac;
